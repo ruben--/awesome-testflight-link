@@ -23,6 +23,9 @@ Collect Public Testflight app URL's (iOS/iPad OS/macOS), feel free to create a i
 
 ## iOS App List
 
+* [Ano](https://ano.chat) - A collaborative shell with built-in AI integration (Claude Code) and custom CLI/MCP automations designed for elite devs.
+
+
 <details open>
 <summary><strong>Available (168 apps)</strong> - Apps currently accepting new testers</summary>
 
